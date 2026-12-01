@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SmartHeal — Professional Wound Healing Management
 
 SmartHeal is a starter full-stack wound-care administration project built with React + Vite, Flask and SQLite.
@@ -60,3 +61,7 @@ SQLite database is created automatically at `backend/smartheal.db` when the back
 - No automated diagnosis or treatment recommendation is provided. Wound assessment and care decisions must be made by qualified healthcare professionals.
 - The product cart is a demo only; no real checkout or payment processing is connected.
 - Before deployment, verify clinicians before granting Doctor access; add audit logs, CSRF protections, HTTPS and applicable privacy / healthcare compliance controls.
+=======
+# Wound_Healing_tracker_Samruddhi
+Wound Healing Tracker – A project to track and monitor wound healing progress.
+>>>>>>> 5ba6e9793e3df86242e19110063e359b7e77fad6
