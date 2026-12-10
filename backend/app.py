@@ -9,8 +9,14 @@ def create_app():
     app = Flask(__name__)
     app.config.from_object(Config)
     CORS(app, supports_credentials=True,
-         resources={r"/api/*": {"origins": ["http://localhost:5174", "http://127.0.0.1:5174"]}})
+         resources={r"/api/*": {"origins": [
+             "http://localhost:5174",
+             "http://127.0.0.1:5174",
+             "http://localhost:5173",
+             "http://127.0.0.1:5173",
+         ]}})
     Path(app.config["UPLOAD_FOLDER"]).mkdir(parents=True, exist_ok=True)
+    Path(app.config["PROCESSED_FOLDER"]).mkdir(parents=True, exist_ok=True)
     db.init_app(app)
     app.register_blueprint(api)
     @app.get("/")
